@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Saad Khan — Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Saad Khan — Platform Software Engineer" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --fg: #e6eaf2;
+      --muted: #b8c1d1;
+      --card: #111a2c;
+      --accent: #5b7cfa;
+      --border: #243049;
+    }
+    .light {
+      --bg: #f7f8fc;
+      --fg: #0c1222;
+      --muted: #4b5a77;
+      --card: #ffffff;
+      --accent: #3b5bff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    header .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .brand { font-weight: 700; font-size: 20px; letter-spacing: 0.5px; }
+    .btn {
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 14px; border-radius:12px; border:1px solid var(--border);
+      background: transparent; color: var(--fg); cursor:pointer; font-size:14px;
+    }
+    .btn.primary { background: var(--accent); color: #fff; border-color: transparent; }
+    .btn:hover { filter: brightness(1.05); }
+    .hero { display: grid; gap: 28px; grid-template-columns: 1.1fr 0.9fr; margin-top: 28px; }
+    .hero h1 { font-size: clamp(28px, 4vw, 44px); margin: 0; line-height: 1.15; }
+    .subtitle { opacity: .9; font-size: 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .pill { border: 1px solid var(--border); padding: 6px 10px; border-radius: 999px; font-size: 12px; opacity: .95; display:inline-block; margin: 4px 6px 0 0; }
+    section { margin-top: 40px; }
+    section h2 { font-size: 22px; margin: 0 0 12px; }
+    ul {
+      padding-left: 18px; margin: 8px 0 0;
+    }
+    .grid2 { display:grid; gap:18px; grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .grid3 { display:grid; gap:18px; grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .exp-item h3 { margin: 0; font-size: 18px; }
+    .row-between { display:flex; align-items:baseline; justify-content:space-between; gap:8px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    footer { text-align:center; padding: 40px 0; color: var(--muted); font-size: 14px; }
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid2, .grid3 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="app">
+    <header>
+      <div class="topbar">
+        <div class="brand">MSK</div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button class="btn" id="toggleMode">Light/Dark</button>
+          <a class="btn primary" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div>
+          <h1>Muhammad Saad Khan</h1>
+          <div class="subtitle">Platform Software Engineer · Software Developer & Network Optimization Engineer</div>
+          <p style="margin-top:10px; opacity:.95;">
+            Results-driven engineer with an M.Sc. in Communications Engineering. I build robust software for embedded devices
+            and high-speed industrial networks, automate CI/CD, and optimize platform performance across Linux and VxWorks.
+            Experienced with protocol development (IbaNET‑E, IEC 61850), kernel-level work, and network reliability analysis.
+          </p>
+          <div style="margin-top:14px; display:flex; flex-wrap:wrap; gap:10px;">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn" href="./Muhammad-Saad-Khan-Resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="muted">Contact</div>
+          <div style="margin-top:8px;">
+            <div>Tampere, Finland</div>
+            <div><a href="mailto:mm.saadkhan289@gmail.com">mm.saadkhan289@gmail.com</a></div>
+            <div><a href="tel:+358442467711">+358 44 246 7711</a></div>
+            <div><a href="https://www.linkedin.com/in/muhammadsaadkhan-msk" target="_blank" rel="noreferrer">LinkedIn</a></div>
+            <div><span class="muted">GitHub</span> — add later</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid2">
+        <div class="card">
+          <div class="muted">Programming & Platforms</div>
+          <div style="margin-top:6px;">
+            <span class="pill">Python</span><span class="pill">C/C++</span><span class="pill">JavaScript</span>
+            <span class="pill">VxWorks</span><span class="pill">Linux</span><span class="pill">Docker</span>
+            <span class="pill">CMake</span><span class="pill">Kernel Development</span><span class="pill">Git/GitHub/GitLab</span>
+            <span class="pill">Jenkins</span><span class="pill">GitHub Actions</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="muted">Networking & Protocols</div>
+          <div style="margin-top:6px;">
+            <span class="pill">IbaNET‑E</span><span class="pill">IEC 61850</span><span class="pill">SCADA/HMI</span>
+            <span class="pill">Wireshark</span><span class="pill">SNMP</span><span class="pill">Cisco ACI</span>
+            <span class="pill">GNS3</span><span class="pill">TCP/IP</span><span class="pill">TLS/SSH/SFTP/RSA</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="muted">Data & ML Tools</div>
+          <div style="margin-top:6px;">
+            <span class="pill">Pandas</span><span class="pill">NumPy</span><span class="pill">Matplotlib</span>
+            <span class="pill">TensorFlow</span><span class="pill">PySpark</span><span class="pill">MATLAB/Simulink</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="muted">Cloud & Security</div>
+          <div style="margin-top:6px;">
+            <span class="pill">Azure Cloud</span><span class="pill">IEC 62443</span><span class="pill">IEC 62351</span>
+            <span class="pill">Confluence</span><span class="pill">Jira</span><span class="pill">SDLC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="card exp-item">
+        <div class="row-between">
+          <h3>Platform Software Engineer (Subcontractor via Adecco)</h3>
+          <div class="muted">GE Vernova — Tampere, Finland · Jun 2025 – Present</div>
+        </div>
+        <ul>
+          <li>Designed and maintained platform software integrating embedded devices with high‑speed industrial networks.</li>
+          <li>Built CI/CD pipelines with GitHub Actions and Jenkins for automated testing and firmware delivery.</li>
+          <li>Integrated cross‑platform builds via CMake and Docker for reproducible development.</li>
+          <li>Developed kernel modules and real‑time drivers to enhance DFR/ADC system performance.</li>
+          <li>Collaborated across VxWorks and Linux teams to ensure robust delivery pipelines.</li>
+          <li>Reduced boot time and memory overhead by 30%+ through performance tuning.</li>
+        </ul>
+      </div>
+
+      <div class="card exp-item">
+        <div class="row-between">
+          <h3>Thesis Worker</h3>
+          <div class="muted">GE Vernova — Tampere, Finland · Aug 2024 – Mar 2025</div>
+        </div>
+        <ul>
+          <li>Developed and optimized communication protocols (IbaNET‑E, IEC 61850) for digital fault recorders.</li>
+          <li>Implemented Python-based performance analysis improving efficiency and reducing errors.</li>
+          <li>Produced technical documentation for integration and knowledge transfer.</li>
+          <li>Applied IEC 62443/62351 practices using TLS, SSH, FTP, SFTP.</li>
+        </ul>
+      </div>
+
+      <div class="card exp-item">
+        <div class="row-between">
+          <h3>Research Assistant</h3>
+          <div class="muted">Aalto University — Espoo, Finland · Nov 2023 – Jul 2024</div>
+        </div>
+        <ul>
+          <li>Ran ray-tracing simulations and performance modeling to improve wireless efficiency.</li>
+          <li>Performed data analysis and optimization in MATLAB/Python.</li>
+          <li>Documented procedures and outcomes for reproducibility.</li>
+        </ul>
+      </div>
+
+      <div class="card exp-item">
+        <div class="row-between">
+          <h3>Assistant Manager (Network Core)</h3>
+          <div class="muted">PTCL — Islamabad, Pakistan · Sep 2022 – Aug 2023</div>
+        </div>
+        <ul>
+          <li>Led network optimization and security management with Nexpose.</li>
+          <li>Deployed solutions via Wireshark, tcpdump, and SNMP to reduce downtime.</li>
+          <li>Migrated to Cisco ACI for scalable, secure architecture.</li>
+          <li>Automated network management with Python, cutting manual effort ~70%.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid2">
+        <div class="card">
+          <h3>Cisco ACI Network Migration</h3>
+          <p>Automated and optimized migration to Cisco ACI improving scalability and reliability.</p>
+          <div><span class="pill">Cisco ACI</span><span class="pill">Automation</span><span class="pill">Networking</span></div>
+        </div>
+        <div class="card">
+          <h3>DFR IbaNET‑E Protocol Communication</h3>
+          <p>Engineered a high‑performance Ethernet framework for DFRs, optimizing real‑time data flow, jitter, and latency.</p>
+          <div><span class="pill">IbaNET‑E</span><span class="pill">Ethernet</span><span class="pill">Real‑time</span></div>
+        </div>
+        <div class="card">
+          <h3>Secure Collaboration Tool</h3>
+          <p>Built a real‑time collaboration tool with WebSockets and Python with a focus on secure transport.</p>
+          <div><span class="pill">Python</span><span class="pill">WebSockets</span><span class="pill">Security</span></div>
+        </div>
+        <div class="card">
+          <h3>Advanced Cryptographic Chat Bot</h3>
+          <p>Implemented end‑to‑end encrypted chat workflows using advanced cryptographic primitives.</p>
+          <div><span class="pill">Cryptography</span><span class="pill">Python</span></div>
+        </div>
+        <div class="card">
+          <h3>Electronic Load Controller</h3>
+          <p>Software‑assisted power distribution control for improved efficiency.</p>
+          <div><span class="pill">Embedded</span><span class="pill">Control</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid2">
+        <div class="card">
+          <div class="row-between"><h3>Aalto University</h3> <div class="muted">Espoo, Finland · 2023–2025</div></div>
+          <div class="muted">M.Sc. Communications Engineering (GPA 4.19/5.00)</div>
+          <p>Incentive scholarship recipient; interests in Software Development, Wireless Communications, and Cloud Networking.</p>
+        </div>
+        <div class="card">
+          <div class="row-between"><h3>NUST</h3> <div class="muted">Islamabad, Pakistan · 2018–2022</div></div>
+          <div class="muted">B.E. Electrical Engineering (GPA 3.49/4.00)</div>
+          <p>Semester scholarship recipient.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid2">
+        <div>
+          <p>Open to software, platform, and network engineering roles. Reach out for opportunities, collaborations, or speaking engagements.</p>
+          <p><strong>Email:</strong> <a href="mailto:mm.saadkhan289@gmail.com">mm.saadkhan289@gmail.com</a><br/>
+             <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/muhammadsaadkhan-msk" target="_blank" rel="noreferrer">/in/muhammadsaadkhan-msk</a><br/>
+             <strong>Location:</strong> Tampere, Finland</p>
+        </div>
+        <div class="card">
+          <form onsubmit="event.preventDefault(); alert('This is a static demo form. Connect a service (e.g., Netlify Forms, Formspree) on deploy.');">
+            <div style="display:grid; gap:10px;">
+              <input required placeholder="Your name" style="padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--fg);" />
+              <input required type="email" placeholder="Email" style="padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--fg);" />
+              <textarea required placeholder="Message" rows="4" style="padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--fg);"></textarea>
+              <button class="btn primary" type="submit">Send</button>
+              <div class="muted" style="font-size:12px;">(Static form placeholder)</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2025 Muhammad Saad Khan — All rights reserved.</footer>
+  </div>
+
+  <script>
+    (function() {
+      const key = "msk-portfolio-theme";
+      const saved = localStorage.getItem(key);
+      if (saved === "light") document.documentElement.classList.add("light");
+      document.getElementById("toggleMode").addEventListener("click", function() {
+        const isLight = document.documentElement.classList.toggle("light");
+        localStorage.setItem(key, isLight ? "light" : "dark");
+      });
+    })();
+  </script>
+</body>
+</html>
